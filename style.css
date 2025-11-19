@@ -1,0 +1,135 @@
+/* General container styling */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Scoreboard styling */
+#scoreboard {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+#scoreboard .team1,
+#scoreboard .team2 {
+    text-align: center;
+}
+
+/* Player stats styling */
+#player-stats {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Commentary styling */
+#commentary {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Game controls styling */
+#game-controls {
+    text-align: center;
+    padding-top: 20px;
+}
+
+#game-controls button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    background-color: #5cb85c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#game-controls button:hover {
+    background-color: #4cae4c;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .container {
+        width: 95%;
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    #scoreboard {
+        flex-direction: column;
+    }
+
+    #scoreboard .team1,
+    #scoreboard .team2 {
+        margin-bottom: 10px;
+    }
+
+    #game-controls button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+/* Stats (Runs, Wickets, Overs) Section */
+#stats-section {
+    width: 80%;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    font-size: 18px;
+}
+
+/* Text for the labels */
+#stats-section p {
+    margin: 8px 0;
+    font-weight: 500;
+}
+
+/* Buttons below the stats */
+#manual-controls {
+    width: 80%;
+    margin: 10px auto 40px auto;
+    text-align: center;
+}
+
+#manual-controls button {
+    padding: 8px 15px;
+    margin: 5px 10px;
+    background-color: #0275d8;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+#manual-controls button:hover {
+    background-color: #025aa5;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    #stats-section {
+        width: 95%;
+    }
+    #manual-controls {
+        width: 95%;
+    }
+    #manual-controls button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}

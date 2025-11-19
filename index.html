@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Cricket Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Interactive Cricket Game</h1>
+        </header>
+
+        <!-- Scoreboard -->
+        <section id="scoreboard">
+            <div class="team1">
+                <h2>Team 1</h2>
+                <p>Score: <span id="team1-score">0</span></p>
+            </div>
+            <div class="team2">
+                <h2>Team 2</h2>
+                <p>Score: <span id="team2-score">0</span></p>
+            </div>
+        </section>
+
+        <!-- Player Statistics -->
+        <section id="player-stats">
+            <h2>Player Statistics</h2>
+            <div id="player-list"></div>
+
+            <p id="batsman-score">Batsman: 0</p>
+            <p id="bowler-score">Bowler: 0</p>
+        </section>
+
+        <!-- Commentary -->
+        <section id="commentary">
+            <h2>Commentary</h2>
+            <p id="commentary-text">Game starts now!</p>
+        </section>
+
+        <!-- Game controls -->
+        <section id="game-controls">
+            <button id="hit-button">Hit</button>
+            <button id="bat-button">Bat</button>
+            <button id="bowl-button">Bowl</button>
+        </section>
+    </div>
+
+    <!-- Runs / Wickets / Overs -->
+    <section id="stats-section">
+        <p>Runs: <span id="runs">0</span></p>
+        <p>Wickets: <span id="wickets">0</span></p>
+        <p>Overs: <span id="overs">0</span></p>
+    </section>
+
+    <section id="manual-controls">
+        <button onclick="addRun(1)">Add 1 Run</button>
+        <button onclick="addWicket()">Add Wicket</button>
+        <button onclick="addOver()">Add Over</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
